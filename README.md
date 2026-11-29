@@ -200,9 +200,8 @@ most of these, once installed and added to a project, will live under the `Tools
 - in the *rig* tab, hit `Configure...` (it may prompt you to save.)
 - inspect all the bones (there are little buttons to see the head and hands and stuff) for any mismatched connections. If you named everything carefully, it should all be good but errors can happen. eg. i had to assign the chest.
 - it's okay if your avatar doesn't have the same amt or kinds of bones as unity shows available to assign. many wow models do not have all 5 fingers, and you might have more due to physbones - they don't need to be assigned. [check VRC creator companion for the absolutely necessary ones](https://creators.vrchat.com/avatars/rig-requirements/)
--IMPORTANTLY: the `upper chest` and the `jaw` bone should NOT be connected. if they are the avatar will move weird and their mouth will be wide open all the time for some reason. (the jaw will still work for talking when it is disconnected from the rig like this.)
-
--make sure to hit apply and then done to save those edits and get out of that screen.
+- IMPORTANTLY: the `upper chest` and the `jaw` bone should NOT be connected. if they are the avatar will move weird and their mouth will be wide open all the time for some reason. (the jaw will still work for talking when it is disconnected from the rig like this.)
+- make sure to hit apply and then done to save those edits and get out of that screen.
 
 
 ## PREPPING MATERIALS
