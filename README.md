@@ -211,7 +211,7 @@ make sure you are logged in to the VRChat SDK with the builder window visible - 
   - `unlock shader` if it is locked.
   - change shader from standard to `.poiyomi > poiyomi toon` open the dropdown.
     - `Color & Normals > Texture` has a blank box. from the **project** view's textures folder, drag the correct texture on to that.
-    - uncheck `Rendering > Culling and Depth > Cull` so backfaces are visible.
+    - go to `Rendering > Culling and Depth > Cull` and set it to `off` so backfaces are visible, if needed.
     - at the bottom of the shader options, find `VRChat Fallback Shader` change it to `standard > opaque > doublesided`
     - if the texture requires transparency, find the `Alpha Options` dropdown menu in `Color & Normals` and uncheck `force opaque`.
   - `lock in optimized shader`
