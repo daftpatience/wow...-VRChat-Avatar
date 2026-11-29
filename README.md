@@ -181,7 +181,7 @@ most of these, once installed and added to a project, will live under the `Tools
 
 ## AVATAR IMPORT/SETUP
 
-- start a 2022 avatar project and add all the prefabs you need.
+- start a 2022 avatar project and add the prefabs mentioned above.
 - drag your FBX into the **project** panel assets folder.
 - drag the imported FBX into the ** **hierarchy**** panel.
 - back in the **project** panel's assets folder, select the FBX.
