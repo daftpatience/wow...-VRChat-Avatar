@@ -59,7 +59,7 @@ it will help immensely with the armature and weight painting later.
 - in a new blender file, drag in the body obj &  hit import. some textures may be missing, this is ok
 - name the object in the collection to something suitable (BASE or BODY or something. then when you do outfits later name those after the outfit etc etc. if you dont name these clearly now you will hate doing unity stuff later)
 - go to **edit mode** (select the object and hit `tab`)
-- hit `A` (select all) `> merge by distance` (this cleans up a lot of messy verts)
+- hit `A` (select all) then right click & hit `> merge by distance` (this cleans up a lot of messy verts)
 - toggle `face orientation` in the overlays tab (upper right dropdown menu with two eclipsing circles). the INSIDE of the model should be red. if any faces are not, go to `mesh > normals > recalculate outside`, then select any stragglers in face select mode and do `mesh > normals > flip`.
 - go to `material properties > surface > base colour` and set it to image texture by clicking the little dot (and select the right .tga) rename these materials for clarity (renaming everything might feel like overkill but UNITY HATES YOU AND YOUR FAMILY so making anything easier now is gonna save you later)
 - `object data properties > geometry data > clear custom normals data` (this is VITAL for aesthetic reasons)
