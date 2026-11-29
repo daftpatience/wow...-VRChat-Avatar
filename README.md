@@ -226,7 +226,7 @@ for now the main body won't be connected to all the outfit materials, we will ad
 
   I made a slightly more complicated shader for the dead outfit. it's really simple and doesn't do a lot of what i want so i encourage everyone to mess around... maybe we can figure out some effects... we're restricted by the need for backfaces to be visible with these avatars.
 
-  here's a really quick rundown of are all the toggles i did. since vi only had one hairstyle i also had to make a new material for the dead version of the hair.
+  here's a really quick rundown of are all the toggles i did. since vi only had one hairstyle i also had to make a new material for the dead version of the hair by copying/pasting/renaming it.
 
 all ghost mats:
 - poiyomi toon
