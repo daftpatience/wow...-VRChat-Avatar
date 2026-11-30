@@ -326,7 +326,7 @@ if the scalings of the `collision radius` seem really, really weird (like they'r
 ## OPTIONAL PROPS
 
 now those weapons or whatever handheld items you may have exported earlier will come into play.
-[this tutorial](https://www.youtube.com/watch?v=m3SH2_7Erqo&t=53s) puts it clearly and concisely!
+[this tutorial](https://www.youtube.com/watch?v=m3SH2_7Erqo&t=53s) puts it clearly and concisely! this makes the weapon attached to your hand, no physics. it's easy but not droppable. there are more ways to make that happen but they're outside my skillset.
 
 optionally, just like the outfits: make the vrcfury toggle menu path something like `weapons/itemname` (so they are all in the same weapons folder) and give them exclusive tags like `lefthand` and `righthand` (so that they automatically replace each other and you arent holding too many things at once).
 
