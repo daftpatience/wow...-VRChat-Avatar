@@ -22,6 +22,7 @@ things to get:
 - if you want to have multiple toggleable outfits, then first export only your avatar in underwear or no clothes at all as the base body (otherwise you'll be missing parts, like legs under skirts. that's fine if you don't want them to clip but it's more work to put them back later.)
 - you can do multiple hairstyles but they're tied to the outfit that goes with them.
 - export every variant you want. sort out and rename the textures for each part so that organizing those materials in unity isnt a nightmare later.
+- you can also do weapons and props, but you'll have to set them aside for later in the guide.
 
 specific fun one that i recommend: make a variant of your avatar that is dressed kinda ghostly. (later i will go over making a dead avatar but we need a custom outfit slot for it. i couldn't figure out how to overlay one shader onto another and this is 2nd best.)
 
@@ -119,6 +120,8 @@ do the same parent > keep offset thing and attach them to appropriate anchors. c
   - click on the outfit material & hit assign
 (i'm often flipping between outfits and doing this to check stuff as i go)
 
+(if you have weapons and want them to be toggleable seperately from the outfits later, separate those individually. these don't need any more work done until waaaay later, so just hide them for now.)
+
 
 
 ### parenting outfit objects to the base armature
@@ -153,6 +156,8 @@ MAKE SURE youre COMPLETELY HAPPY with all this before moving on! Unity is not as
 - ENSURE the applied scaling is `FBX ALL` and not whatever it's defaulted to. if you dont do this unity will pretend everything is cool right until youre almost done and then it will throw your whole project in the garbage
 
 name that fbx file something very clear so it's easy to find.
+
+(if you have any weapons, export those individually to their own FBX files with the same settings. you can select them and then choose `selected only` while exporting so it isn't the whole file.)
 
 
 
@@ -276,7 +281,7 @@ TECHNICALLY you can call this done & upload it! it's playable now but it'll be w
 - IF you made any blendshapes to go with this outfit (like hat hair) Add action `+ > Blendshape` and select the correct blendshape.
 - `options > saved between worlds`
 - `options > Enable Exclusive Tags` (this will make it so toggling an outfit on automatically turns the others off)
-  - in *Exclusive tag* field, type "outfit" or something
+  - in *Exclusive tag* field, type "outfit" or something. they should all have the same tag for this to work.
 
 
 now we repeat all that for the remaining outfits:
@@ -303,9 +308,9 @@ you can test all these toggles by adding `tools > gesture manager`. It's a good 
 
 adding premade prefabs like this isn't too hard, they usually come with tutorials. most of the time you just find the right prefab and drag it on to the character in the hierarchy. you can do it i believe in you
 
-- [gogoloco](https://gogoloco.net/) lets you do a lot of nice sitting/lying poses in and out of VR and also adjust your position in space (flying!)
+- [gogoloco](https://gogoloco.net/) lets you do a lot of nice sitting/lying poses in and out of VR and also adjust your position in space (flying!) it's FREE!
 (it's honestly a little easier to download it from gumroad than to install it with VCC but you can do it that way too.)
-- [syncdance](https://kiny.booth.pm/items/4881102)
+- [syncdance](https://kiny.booth.pm/items/4881102) to do silly dances. costs money.
 
 check out places like Booth, Jinxxy, Nexxy, gumroad etc. if you want to find more things to put on your avi.
 
@@ -317,6 +322,13 @@ check out places like Booth, Jinxxy, Nexxy, gumroad etc. if you want to find mor
 if the scalings of the `collision radius` seem really, really weird (like they're gigantic unless you bring them down to .00001 size) then you didn't export the fbx with the right scaling settings (fbx all) and you're gonna have to start over in unity from the top or give up on physbones. don't ask me why i know this.
 
 `gesture manager` is exceptionally useful for testing these!
+
+## OPTIONAL PROPS
+
+now those weapons or whatever handheld items you may have exported earlier will come into play.
+[this tutorial](https://www.youtube.com/watch?v=m3SH2_7Erqo&t=53s) puts it clearly and concisely!
+
+optionally, just like the outfits: make the vrcfury toggle menu path something like `weapons/itemname` (so they are all in the same weapons folder) and give them exclusive tags like `lefthand` and `righthand` (so that they automatically replace each other and you arent holding too many things at once).
 
 
 ## UPLOADING AVATAR
@@ -336,6 +348,5 @@ thanks for reading all this!! i hope it isn't too difficult. feel free to messag
 
 ### SOMEDAY WE'LL FIGURE OUT
 
-- held/droppable items
 - cool effects like smoke and flames and stuff
 - maybe somehow exporting and applying animations... that's some big brained stuff...
