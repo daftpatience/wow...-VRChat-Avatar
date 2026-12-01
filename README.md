@@ -225,7 +225,7 @@ make sure you are logged in to the VRChat SDK with the builder window visible - 
     - if the texture requires transparency, find the `Alpha Options` dropdown menu in `Color & Normals` and uncheck `force opaque`.
   - `lock in optimized shader`
 
-repeat these steps for every material except your dead/ghost one, if you made one of those.
+repeat these steps for every material except your dead/ghost one, if you made one of those. you can right click on a material to `copy material` and then go to another one and `paste material properties` to make it faster, but you'll still need to swap in the appropriate textures for each one.
 
 for now the main body won't be connected to all the outfit materials, we will add toggles for that soon.
 
