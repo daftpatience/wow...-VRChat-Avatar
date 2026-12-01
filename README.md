@@ -139,7 +139,7 @@ do the same parent > keep offset thing and attach them to appropriate anchors. c
 
 visemes are the mouth shapes that VRChat uses to make your avi talk. these are made with blendshapes/shapekeys, and they deform the mesh in little saved poses without ruining the base model. you can also use shapekeys to make other parts of the mesh move, which you can later turn into a toggle or a part of a toggle in unity. things like smushing the hair inside a helmet, or facial expressions.
 
-technically visemes aren't necessary. if you make a single jaw bone parented to you head armature and weight paint it only to the jaw area (so that it doesn't snag the upper lip) you can use that later for a basic jaw flap animation.
+technically visemes aren't necessary. if you make a single jaw bone parented to you head armature and weight paint it only to the jaw area (so that it doesn't snag the upper lip) you can tell unity to use that later for a basic jaw flap talking animation.
 
 - [viseme/shapekey tutorial](https://www.youtube.com/watch?v=8hCXeUSisFU&t=1489s)
 (she doesn't go over every viseme, but the setup info is good. HIGHLY recommend just grabbing a mirror and referencing your own face!)(also, it starts with a blinking pose, but WoW characters just have a funny little eyelid texture that blips in, so feel free to ignore/delete that if you don't wanna bother with it. if you do wanna bother, maybe try using the knife tool to cut out the shape of the eyelid better and then bury it above the eye to make a blendshape where you pull it down like blinds haha.)
