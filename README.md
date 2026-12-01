@@ -214,7 +214,7 @@ most of these, once installed and added to a project, will live under the `Tools
 
 ## PREPPING MATERIALS
 
-make sure you are logged in to the VRChat SDK with the builder window visible - there's usually a warning about the textures that has an auto fix button. as soon as it shows up make sure to hit it or it's gonna make you redo all this hard work later. they may come back as you add and change materials, just hit auto fix again when it comes up.
+make sure you are logged in to the VRChat SDK with the builder window visible - there's usually a red warning about the textures. as soon as it shows up make sure to hit Auto Fix or it's gonna make you redo all this hard work later. they may come back as you add and change materials, just hit auto fix again when it comes up.
 
 - in the **project** view's materials folder there should be many orbs with familiar names. pick one and look at the **inspector**.
   - `unlock shader` if it is locked.
