@@ -273,17 +273,17 @@ TECHNICALLY you can call this done & upload it! it's playable now but it'll be w
 
 - select avatar in  **hierarchy** (you should see a blue selection outline) and look at the **inspector**.
 - hit `Add Component` and search `Toggle (VRCFury)`
-- in *menu path* field, type `outfits/fishingoutfit` or whatever you want to call it. the `outfits/` part makes a subfolder on your radial menu, and you can tell other items to follow this same file path.
-- `Add Action > Object Toggle` (we are showing/hiding outfit parts)
-  -`Turn On:` drag in the outfit from the  **hierarchy** (this is your shoulderpads/helmet/skirt/tabbard/cape/whatever. now that it is set to ON that means its OFF everywhere else but here.)
-- Add Action `+` (this is now a tiny plus rather than a big button) `> Material Swap` (we are changing the texture on the body)
-  - set `Renderer` to your base body object. (you can drag it in from the  **hierarchy**)
-  - set `slot` to the base body texture slot (nude/underwear/whatever you called it)
-  - set `material` to the outfit material you want to change it to. (you can drag it in from the materials folder in the **project** view)
-- IF you made any blendshapes to go with this outfit (like hat hair) Add action `+ > Blendshape` and select the correct blendshape.
-- `options > saved between worlds`
-- `options > Enable Exclusive Tags` (this will make it so toggling an outfit on automatically turns the others off)
-  - in *Exclusive tag* field, type "outfit" or something. they should all have the same tag for this to work.
+	- in *menu path* field, type `outfits/fishingoutfit` or whatever you want to call it. the `outfits/` part makes a subfolder on your radial menu, and you can tell other items to follow this same file path.
+	- `Add Action > Object Toggle` (we are showing/hiding outfit parts)
+	  -`Turn On:` drag in the outfit from the  **hierarchy** (this is your shoulderpads/helmet/skirt/tabbard/cape/whatever. now that it is set to ON that means its OFF everywhere else but here.)
+	- Add Action `+` (this is now a tiny plus rather than a big button) `> Material Swap` (we are changing the texture on the body)
+	  - set `Renderer` to your base body object. (you can drag it in from the  **hierarchy**)
+	  - set `slot` to the base body texture slot (nude/underwear/whatever you called it)
+	  - set `material` to the outfit material you want to change it to. (you can drag it in from the materials folder in the **project** view)
+	- IF you made any blendshapes to go with this outfit (like hat hair) Add action `+ > Blendshape` and select the correct blendshape.
+	- `options > saved between worlds`
+	- `options > Enable Exclusive Tags` (this will make it so toggling an outfit on automatically turns the others off)
+	  - in *Exclusive tag* field, type "outfit" or something. they should all have the same tag for this to work.
 
 
 now we repeat all that for the remaining outfits:
