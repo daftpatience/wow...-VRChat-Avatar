@@ -199,7 +199,7 @@ most of these, once installed and added to a project, will live under the `Tools
 - in the *materials* tab, change location to Use `External Materials` and apply. this will make a materials folder in your assets.
 - in the materials folder, `right click > create > folder` name it Textures
 
-- drag ALL your textures into that folder. we will apply them where they belong later.
+- drag ALL your textures into that folder. if everything was named correctly, the textures should automatically apply. if not, we will apply them where they belong later.
 
 
 ## CONFIGURING RIG
@@ -214,10 +214,9 @@ most of these, once installed and added to a project, will live under the `Tools
 
 ## PREPPING MATERIALS
 
-(i'm using poiyomi toon shaders for this - other shaders will work but the settings are different and idk them.)
-make sure you are logged in to the VRChat SDK with the builder window visible - there's usually a warning about the textures that has an auto fix button. as soon as it shows up make sure to hit it or it's gonna make you redo all this hard work later.
+make sure you are logged in to the VRChat SDK with the builder window visible - there's usually a warning about the textures that has an auto fix button. as soon as it shows up make sure to hit it or it's gonna make you redo all this hard work later. they may come back as you add and change materials, just hit auto fix again when it comes up.
 
-- in the **project** view's materials folder there should be many gray orbs with familiar names. pick one and look at the **inspector**.
+- in the **project** view's materials folder there should be many orbs with familiar names. pick one and look at the **inspector**.
   - `unlock shader` if it is locked.
   - change shader from standard to `.poiyomi > poiyomi toon` open the dropdown.
     - `Color & Normals > Texture` has a blank box. from the **project** view's textures folder, drag the correct texture on to that.
