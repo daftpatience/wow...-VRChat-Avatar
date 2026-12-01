@@ -150,7 +150,7 @@ technically visemes aren't necessary. if you make a single jaw bone parented to 
 
 ## EXPORTING AVATAR
 
-MAKE SURE youre COMPLETELY HAPPY with all this before moving on! Unity is not as friendly as blender about making alterations.
+MAKE SURE you're COMPLETELY HAPPY with all this before moving on! Unity is not as friendly as blender about making alterations.
 
 - ensure all outfit layers are visible.
 - ensure body texture is assigned to your nude/underwear base.
