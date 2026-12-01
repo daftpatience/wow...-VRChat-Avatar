@@ -80,6 +80,8 @@ any VRChat avatar tutorial about adding armatures should work here.
 (there's a good chance you won't need eye bones since warcraft avis just use textures)
 tutorials should be VRChat avatar specific, as unity/vrchat requires certain bones with certain names. you can also try using auto rigging tools like rigify (riggify?) but make sure to compare to [VRC Rig Requirements](https://creators.vrchat.com/avatars/rig-requirements/)
 
+![graphic of the usual vrchat armature setup](https://cgtyphoon.com/wp-content/uploads/2026/06/cgtyphoon-vrchat-avatar-armature-setup-03-980x551.jpg)
+
 the tutorial i've used is rainhet chaneru's:
 - [armature](https://www.youtube.com/watch?v=2QkgqsRyRMo)
 - [weight painting](https://www.youtube.com/watch?v=_PB-H7t0kHI)  
