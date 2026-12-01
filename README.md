@@ -100,7 +100,7 @@ do the same parent > keep offset thing and attach them to appropriate anchors. c
 
 ### separating the hair from the head:
 
-- in **edit mode** go to `material properties`, click on hair texture & click the select button
+- in **edit mode** go to `material properties`, click on hair material & click the select button
   (this will select all faces that use the texture)
 - if you only want one hairstyle on the base body: hit `Y` (split) to split the hair from the head without separating it.
   (this will be useful for blendshapes to hide it under hats etc.)
@@ -110,10 +110,10 @@ do the same parent > keep offset thing and attach them to appropriate anchors. c
 
 ### isolating clothing/accessories:
 
--select all accessory textures using the same method as selecting the hair
+-select all accessory materials using the same method as selecting the hair
   (shoulderpads, capes, helms, etc.)
 - carefully select all faces that aren't the same as the base body. everything but the base body should be selected
-  (tabbards, skirts, wide sleeves, etc. you can toggle visibility of the base body to compare)
+  (tabbards, skirts, wide sleeves, boot cuffs, etc. you can toggle visibility of the base body to compare)
 - hit `ctrl+I` to invert selection
 - hit `del > faces` to delete all the redundant body parts. some of the outfit will go away, this is okay! we are going to make a toggle later to change the texture of the base body to match each outfit. that way there's no clipping outfit layers against *most* of the body, at least.
 - for now if you want to view the base body with the right textures in blender, select the base body & go to the material properties tab:
