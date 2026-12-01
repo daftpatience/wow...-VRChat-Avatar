@@ -120,7 +120,7 @@ do the same parent > keep offset thing and attach them to appropriate anchors. c
   - hit the `+` to add a new material
   - hit the browse button (little checkered ball with a dropdown) & link the existing outfit material
   - click on the base body material & hit the `select` button
-  - click on the outfit material & hit assign
+  - click on the outfit material & hit `assign`
 (i'm often flipping between outfits and doing this to check stuff as i go)
 
 (if you have weapons and want them to be toggleable seperately from the outfits later, separate those individually. these don't need any more work done until waaaay later, so just hide them for now.)
