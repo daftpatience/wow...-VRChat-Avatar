@@ -191,7 +191,7 @@ most of these, once installed and added to a project, will live under the `Tools
 
 - start a 2022 avatar project and add the prefabs mentioned above.
 - drag your FBX into the **project** panel assets folder.
-- drag the imported FBX into the ** **hierarchy**** panel.
+- drag the imported FBX into the **hierarchy** panel.
 - back in the **project** panel's assets folder, select the FBX.
 - now we look at the **inspector** panel.
 - in the *model* tab, check `Legacy Blend Shape Normals` on and apply.
