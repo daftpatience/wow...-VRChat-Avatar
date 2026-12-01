@@ -81,6 +81,7 @@ any VRChat avatar tutorial about adding armatures should work here.
 tutorials should be VRChat avatar specific, as unity/vrchat requires certain bones with certain names. you can also try using auto rigging tools like rigify (riggify?) but make sure to compare to [VRC Rig Requirements](https://creators.vrchat.com/avatars/rig-requirements/)
 
 ![graphic of the usual vrchat armature setup](/cgtyphoon-vrc-armature.jpg)
+(note that you do want your hands rigged too, this ref img is just for the big stuff)
 
 the tutorial i've used is rainhet chaneru's:
 - [armature](https://www.youtube.com/watch?v=2QkgqsRyRMo)
