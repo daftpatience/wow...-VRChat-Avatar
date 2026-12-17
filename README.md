@@ -231,6 +231,7 @@ repeat these steps for every material except your dead/ghost one, if you made on
 for now the main body won't be connected to all the outfit materials, we will add toggles for that soon.
 
 ### GHOSTLY material for when you're dead
+---
 
 I made a slightly more complicated shader for the dead outfit. it's really simple and doesn't do a lot of what i want so i encourage everyone to mess around... maybe we can figure out some effects... we're restricted by the need for backfaces to be visible with these avatars.
 
@@ -245,7 +246,7 @@ for any ghost textures that require transparency (usually hair) you'll need to m
  - save your texture as a png or jpeg or another tga (it will prompt you to flatten the image. this is fine.) make sure it is named something like texturename_emission.tga or whatever so you know what it's for.
 
 once that's done we go back to unity (make sure to drag those new files into your project's textures folder in unity!)
-all ghost materials:
+for all ghost materials:
 - poiyomi toon
 - top right setting change from opaque to transclipping or transparent (whichever looks better to you)
 - `Color & normals > Color and alpha` (RGBA 105 112 128 150)
