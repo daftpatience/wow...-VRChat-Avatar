@@ -230,8 +230,7 @@ repeat these steps for every material except your dead/ghost one, if you made on
 
 for now the main body won't be connected to all the outfit materials, we will add toggles for that soon.
 
-### GHOSTLY material for when you're dead
----
+## GHOSTLY material for when you're dead
 
 I made a slightly more complicated shader for the dead outfit. it's really simple and doesn't do a lot of what i want so i encourage everyone to mess around... maybe we can figure out some effects... we're restricted by the need for backfaces to be visible with these avatars.
 
