@@ -253,6 +253,7 @@ now, back to the unity material mines. for each ghostly material:
 - `alpha options > uncheck force opaque`
 - `Special FX > emissions >` check & open `emission 1` (0 doesnt do anything)
 	- if material is transparent, drag the emmission mask texture you made into the emission mask slot.
+	- `Emission Color` (RGBA 134 178 183 255)
 	- `Emission strength` 5
 	- check `use base colours` ON
 - `rendering > cull` off, `ZClip` on
