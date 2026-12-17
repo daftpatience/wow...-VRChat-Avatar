@@ -18,9 +18,9 @@ things to get:
 
 - make your character in WMV! i didnt do this myself so i cant say anything helpful. [murog linked this tut](https://blenderartists.org/t/quick-tutorial-how-to-export-world-of-warcraft-assets-to-render-with-cycles/531730)
 
-- export your avatar as an obj file.
+- export your avatar as a `wavefront obj` file.
 - if you want to have multiple toggleable outfits, then first export only your avatar in underwear or no clothes at all as the base body (otherwise you'll be missing parts, like legs under skirts. that's fine if you don't want them to clip but it's more work to put them back later.)
-- you can do multiple hairstyles but they're tied to the outfit that goes with them.
+- you can do multiple hairstyles but for our simple purposes they're tied to the outfit that goes with them.
 - export every variant you want. sort out and rename the textures for each part so that organizing those materials in unity isnt a nightmare later.
 - you can also do weapons and props, but you'll have to set them aside for later in the guide.
 
@@ -86,7 +86,7 @@ tutorials should be VRChat avatar specific, as unity/vrchat requires certain bon
 the tutorial i've used is rainhet chaneru's:
 - [armature](https://www.youtube.com/watch?v=2QkgqsRyRMo)
 - [weight painting](https://www.youtube.com/watch?v=_PB-H7t0kHI)  
-she has a whole guide series about making avatars from scratch that is one of the more thorough ones out there.
+she has a whole guide series about making avatars from scratch that is one of the more thorough ones out there. not every bit is relevant to our needs here (there's no need to delete half the avi and mirror it, or to remove the head. many wow models are not symmetrical in the first place and this can cause issues)
 
 IF you want any physbones (wavy hair, clothing bits, boob jiggle, etc.) you can add bones at this stage.  
 do the same parent > keep offset thing and attach them to appropriate anchors. cape > chest, skirt > hips, hair > head, etc. if you have multiple outfits that can fit the same bones, make sure to weight paint them properly.
@@ -123,7 +123,7 @@ do the same parent > keep offset thing and attach them to appropriate anchors. c
   - click on the outfit material & hit `assign`
 (i'm often flipping between outfits and doing this to check stuff as i go)
 
-(if you have weapons and want them to be toggleable seperately from the outfits later, separate those individually. these don't need any more work done until waaaay later, so just hide them for now.)
+(if you have weapons and want them to be toggleable separately from the outfits later, separate those individually. these don't need any more work done until waaaay later, so just hide them for now.)
 
 
 
@@ -160,7 +160,7 @@ MAKE SURE you're COMPLETELY HAPPY with all this before moving on! Unity is not a
 
 name that fbx file something very clear so it's easy to find.
 
-(if you have any weapons, export those individually to their own FBX files with the same settings. you can select them and then choose `selected only` while exporting so it isn't the whole file.)
+(if you have any weapons, export those individually to their own FBX files with the same settings. you can select them and then choose `selected only` while exporting so it isn't the whole file. make sure each weapon is exported on it's own.)
 
 
 
@@ -170,7 +170,7 @@ name that fbx file something very clear so it's easy to find.
 welcome to hell... i'm much less confident in unity. i'll list everything i did... hopefully it all works.
 good luck 😭
 
-the [rainhet tutorial](www.youtube.com/watch?v=7MDyVTpxW8) has much of this if you need visuals. it's not as specific to our purposes and it's an outdated VCC install process so be sure to follow along with what's written here!
+the [rainhet tutorial](www.youtube.com/watch?v=7MDyVTpxW8) has much of this if you need visuals. it's not as specific to our purposes and it's an outdated VCC install process so be sure to follow along with what's written here first and foremost!
 
 
 ## VCC SETUP
@@ -189,11 +189,12 @@ most of these, once installed and added to a project, will live under the `Tools
 
 ## AVATAR IMPORT/SETUP
 
-- start a 2022 avatar project and add the prefabs mentioned above.
+- start a 2022 avatar project and add the prefabs mentioned above (vrcfury, poiyomi toon, easy expressions manager) as well as avatars 3.0 manager. you don't need any of the other selectable options for this setup, but adding any more won't break anything.
+- wait for unity to open. the first launch is always the longest wait.
 - drag your FBX into the **project** panel assets folder.
 - drag the imported FBX into the **hierarchy** panel.
 - back in the **project** panel's assets folder, select the FBX.
-- now we look at the **inspector** panel.
+- now we look at the **inspector** panel. (at any time, you can lock 🔒 or unlock 🔓 this window from the top right icon, so that it stays on what you want to be looking at while you click around.)
 - in the *model* tab, check `Legacy Blend Shape Normals` on and apply.
 - in the *rig* tab, change animation type to `Humanoid` and apply.
 - in the *materials* tab, change location to Use `External Materials` and apply. this will make a materials folder in your assets.
@@ -207,14 +208,14 @@ most of these, once installed and added to a project, will live under the `Tools
 - select avatar FBX in **project** panel assets folder and look at the **inspector**.
 - in the *rig* tab, hit `Configure...` (it may prompt you to save.)
 - inspect all the bones (there are little buttons to see the head and hands and stuff) for any mismatched connections. If you named everything carefully, it should all be good but errors can happen. eg. i had to assign the chest.
-- it's okay if your avatar doesn't have the same amt or kinds of bones as unity shows available to assign. many wow models do not have all 5 fingers, and you might have more due to physbones - they don't need to be assigned. [check VRC creator companion for the absolutely necessary ones](https://creators.vrchat.com/avatars/rig-requirements/)
+- it's okay if your avatar doesn't have the same amt or kinds of bones as unity shows available to assign. many wow models do not have all 5 fingers, and you might have more due to physbones - they don't need to be assigned. [check VRC creator companion for the absolutely necessary ones.](https://creators.vrchat.com/avatars/rig-requirements/)
 - IMPORTANTLY: the `upper chest` and the `jaw` bone should NOT be connected. if they are the avatar will move weird and their mouth will be wide open all the time for some reason. (the jaw will still work for talking when it is disconnected from the rig like this.)
 - make sure to hit apply and then done to save those edits and get out of that screen.
 
 
 ## PREPPING MATERIALS
 
-make sure you are logged in to the VRChat SDK with the builder window visible - there's usually a red warning about the textures. as soon as it shows up make sure to hit Auto Fix or it's gonna make you redo all this hard work later. they may come back as you add and change materials, just hit auto fix again when it comes up.
+make sure you are logged in to the VRChat SDK with the builder window visible - there's usually a red warning about the textures. as soon as it shows up make sure to hit `Auto Fix` or it's gonna make you redo all this hard work later. they may come back as you add and change materials, just hit auto fix again whenever it comes up.
 
 - in the **project** view's materials folder there should be many orbs with familiar names. pick one and look at the **inspector**.
   - `unlock shader` if it is locked.
@@ -231,19 +232,26 @@ for now the main body won't be connected to all the outfit materials, we will ad
 
 ### GHOSTLY material for when you're dead
 
-  I made a slightly more complicated shader for the dead outfit. it's really simple and doesn't do a lot of what i want so i encourage everyone to mess around... maybe we can figure out some effects... we're restricted by the need for backfaces to be visible with these avatars.
+I made a slightly more complicated shader for the dead outfit. it's really simple and doesn't do a lot of what i want so i encourage everyone to mess around... maybe we can figure out some effects... we're restricted by the need for backfaces to be visible with these avatars.
 
-  here's a really quick rundown of are all the toggles i did. since vi only had one hairstyle i also had to make a new material for the dead version of the hair by copying/pasting/renaming it.
+here's a really quick rundown of what i did. since vi only had one hairstyle i also had to make a new material for the dead version of the hair by copying/pasting/renaming it.
 
-all ghost mats:
+for any ghost textures that require transparency (usually hair) you'll need to make an emission mask texture out of them. we'll have to switch over to an image editing program for a bit. paint.net is free so i'll go over using that. (thank murog for reminding me not everyone knows their way around art programs!)
+
+ - in paint.net open your texture.tga
+ - `adjustments > hue/saturation... ` turn lightness all the way up.
+ - `ctrl+shift+n` to make a new layer. drag that new layer to underneath your texture.
+ - use the bucket tool (shortcut `f`) to fill the new layer in with black.
+ - save your texture as a png or jpeg or another tga (it will prompt you to flatten the image. this is fine.) make sure it is named something like texturename_emission.tga or whatever so you know what it's for.
+
+once that's done we go back to unity (make sure to drag those new files into your project's textures folder in unity!)
+all ghost materials:
 - poiyomi toon
-- top right setting change from opaque to transparent
+- top right setting change from opaque to transclipping or transparent (whichever looks better to you)
 - `Color & normals > Color and alpha` (RGBA 105 112 128 150)
 - `alpha options > uncheck force opaque`
 - `Special FX > emissions >` check & open `emission 1` (0 doesnt do anything)
-	- if material has transparency like hair, add emission mask texture
-		(make a copy of the hair & turn hair white and background black in whatever art program)
-	- `Emission Color` (RGBA 134 178 183 255)
+	- if material is transparent, drag the emmission mask texture you made into the emission mask slot.
 	- `Emission strength` 5
 	- check `use base colours` ON
 - `rendering > cull` off, `ZClip` on
