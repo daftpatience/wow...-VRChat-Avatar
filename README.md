@@ -236,7 +236,7 @@ I made a slightly more complicated shader for the dead outfit. it's really simpl
 
 here's a really quick rundown of what i did. since vi only had one hairstyle i also had to make a new material for the dead version of the hair by copying/pasting/renaming it.
 
-for any ghost textures that require transparency (usually hair) you'll need to make an emission mask texture out of them. we'll have to switch over to an image editing program for a bit. paint.net is free so i'll go over using that. (thank murog for reminding me not everyone knows their way around art programs!)
+for any ghost textures that require transparency (usually hair) you'll need to make an emission mask texture out of them. we'll have to switch over to an image editing program for a bit. [paint.net](https://paint.net/download.html) is free so i'll go over using that. (thank murog for reminding me not everyone knows their way around art programs!)
 
  - in paint.net open your texture.tga
  - `adjustments > hue/saturation... ` turn lightness all the way up.
