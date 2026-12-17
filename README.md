@@ -245,7 +245,8 @@ for any ghost textures that require transparency (usually hair) you'll need to m
  - save your texture as a png or jpeg or another tga (it will prompt you to flatten the image. this is fine.) make sure it is named something like texturename_emission.tga or whatever so you know what it's for.
 
 once that's done we go back to unity (make sure to drag those new files into your project's textures folder in unity!)
-for all ghost materials:
+
+now, for all ghost materials:
 - poiyomi toon
 - top right setting change from opaque to transclipping or transparent (whichever looks better to you)
 - `Color & normals > Color and alpha` (RGBA 105 112 128 150)
