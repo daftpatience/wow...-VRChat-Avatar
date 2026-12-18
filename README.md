@@ -77,16 +77,22 @@ it will help immensely with the armature and weight painting later.
 ## BASE BODY ARMATURE & WEIGHTS
 
 any VRChat avatar tutorial about adding armatures should work here.
-(there's a good chance you won't need eye bones since warcraft avis just use textures)
 tutorials should be VRChat avatar specific, as unity/vrchat requires certain bones with certain names. you can also try using auto rigging tools like rigify (riggify?) but make sure to compare to [VRC Rig Requirements](https://creators.vrchat.com/avatars/rig-requirements/)
 
 ![graphic of the usual vrchat armature setup](/cgtyphoon-vrc-armature.jpg)
 (note that you do want your hands rigged too, this ref img is just for the big stuff)
 
 the tutorial i've used is rainhet chaneru's:
-- [armature](https://www.youtube.com/watch?v=2QkgqsRyRMo)
+- [armature](https://www.youtube.com/watch?v=2QkgqsRyRMo) [see notes](#WoW-specific-rigging)
 - [weight painting](https://www.youtube.com/watch?v=_PB-H7t0kHI)  
 she has a whole guide series about making avatars from scratch that is one of the more thorough ones out there. not every bit is relevant to our needs here (there's no need to delete half the avi and mirror it, or to remove the head. many wow models are not symmetrical in the first place and this can cause issues)
+
+### WoW specific rigging
+- your avi won't be exported in a tpose. this is okay, it's just fiddly to work around. you may want to make use of `H` (hide) and `alt-H` (unhide) on parts of the mesh in edit mode while you work on parts like the hands.
+- depending on your race you may not have as many fingers. vrchat requires the thumb, index, and middle, so it's okay to omit the ring and pinky finger if needed.
+- the rainhet tutorial gives two bones per eye, which isn't required here. you just need one horizontal bone (like the first one she adds), the base of which should sit where you imagine the back of the eyesocket is. much shallower/smaller than the big anime eyes in the tutorial! also, the eyeball itsself is just a texture, so the only part we can move around is the pupil. you may need to adjust it's position so it only clips into the head where you want it to.
+- keep in mind that the mesh is only going to be able to pivot where there are edge loops. especially on less obvious parts like the hair, it's good to have the bones line up to an edge loop. these models are pretty lowpoly, so we aren't gonna have a lot of long bone chains on those parts.
+![example of the bones aligning with edges](/rig_hinges.jpg)
 
 IF you want any physbones (wavy hair, clothing bits, boob jiggle, etc.) you can add bones at this stage.  
 do the same parent > keep offset thing and attach them to appropriate anchors. cape > chest, skirt > hips, hair > head, etc. if you have multiple outfits that can fit the same bones, make sure to weight paint them properly.
@@ -142,7 +148,7 @@ visemes are the mouth shapes that VRChat uses to make your avi talk. these are m
 technically visemes aren't necessary. if you make a single jaw bone parented to you head armature and weight paint it only to the jaw area (so that it doesn't snag the upper lip) you can tell unity to use that later for a basic jaw flap talking animation.
 
 - [viseme/shapekey tutorial](https://www.youtube.com/watch?v=8hCXeUSisFU&t=1489s)
-(she doesn't go over every viseme, but the setup info is good. HIGHLY recommend just grabbing a mirror and referencing your own face!)(also, it starts with a blinking pose, but WoW characters just have a funny little eyelid texture that blips in, so feel free to ignore/delete that if you don't wanna bother with it.)
+(she doesn't go over every viseme, but the setup info is good. HIGHLY recommend just grabbing a mirror and referencing your own face!)(also, it starts with a blinking pose, but WoW characters just have a funny little eyelid texture that blips in, so feel free to mess around to make a blink blendshape that you like however you want. you could take the blinking texture and blip it out, or do what Murog did and manipulate the verts on the actual head mesh!)
 - [list of VRChat required visemes](https://wiki.vrchat.com/wiki/Visemes) note that unity prefers `i`, `o`, and `u`, to be named `ih`, `oh`, and `ou`, or you'll have to manually assign those later.
 
 
@@ -232,9 +238,9 @@ for now the main body won't be connected to all the outfit materials, we will ad
 
 ## GHOSTLY material for when you're dead
 
-I made a slightly more complicated shader for the dead outfit. it's really simple and doesn't do a lot of what i want so i encourage everyone to mess around... maybe we can figure out some effects... we're restricted by the need for backfaces to be visible with these avatars.
+I made a slightly more complicated shader for the dead outfit. it doesn't do a lot of what i want so i encourage everyone to mess around... maybe we can figure out some effects... we're restricted by the need for backfaces to be visible with these avatars.
 
-here's a really quick rundown of what i did. since vi only had one hairstyle i also had to make a new material for the dead version of the hair by copying/pasting/renaming it.
+here's a rundown of what i did. since vi only had one hairstyle i also had to make a new material for the dead version of the hair by copying/pasting/renaming it.
 
 for any ghost textures that require transparency (usually hair) you'll need to make an emission mask texture out of them. we'll have to switch over to an image editing program for a bit. [paint.net](https://paint.net/download.html) is free so i'll go over using that. (thank murog for reminding me not everyone knows their way around art programs!)
 
@@ -249,15 +255,17 @@ once that's done make sure to drag those new files into your unity project's tex
 now, back to the unity material mines. for each ghostly material:
 - poiyomi toon
 - top right setting change from opaque to transclipping or transparent (whichever looks better to you)
-- `Color & normals > Color and alpha` (RGBA 105 112 128 150)
+- `Color & normals > Color and alpha` use the RGBA sliders to pick a tone to overlay onto your avatar. the A (alpha) value at the bottom will also change your avi's transparency once you do the next step; (also, you can save this swatch by clicking the little square in the swatches area at the bottom of the popup)
 - `alpha options > uncheck force opaque`
 - `Special FX > emissions >` check & open `emission 1` (0 doesnt do anything)
 	- if material is transparent, drag the emmission mask texture you made into the emission mask slot.
-	- `Emission Color` (RGBA 134 178 183 255)
+	- `Emission Color` pick a color for your emissions. you can reuse the swatch from earlier or mix a new shade to your liking.
 	- `Emission strength` 5
 	- check `use base colours` ON
 - `rendering > cull` off, `ZClip` on
 - `fallback: standard > transparent > doublesided`
+
+i also got some good results by turning on `Shading > Rim Lighting` and fussing with the bars in `color & blending` and `shape controls`. (no solid answers here just turn stuff up and down and see if it looks cool. try not to turn brightness up too high, unity won't show how it comes out in vr and you can really make it blinding.)
 
 right click on the shader and copy material properties. paste this onto all your dead materials (you'll have to replace the textures each time!
 it took a little fiddling to get the hair to behave. I found copying the material properties of the normal hair and pasting it on the ghost hair and then changing it back to transparent worked.)
@@ -271,8 +279,12 @@ this is the absolute base important thing you need for your avatar to work in VR
 - click `Add Component` and search for `VRC Avatar Descriptor`.
   - `view > edit view position` you'll see a little floating sphere with a gimbal to move around in the scene. align this vertically with the eyeline of your avatar, and align the depth with approximately the eyesockets. keep it centered on the X axis (between the eyes).
   - `Lipsync > Auto Detect` check that all your visemes got copied correctly and assign any missing ones. if you used the jaw flap method, you can set it to that instead, and then set the min and max jaw movement.
-  - if you made a blendshape for blinking, open the `eye look > eyelids` dropdown:  
-		- `eyelid type`: drag in the body mesh from the hierarchy  
+	- if you rigged the eyes, open `eye look > eyes`
+		- in `transforms`, assign `left eye bone` and `right eye bone` to the correct bones from your armature
+	  - in `rotation states` you can fuss with the limits on the eye movements so they point in the right directions and behave normally. i can't give you hard numbers here, just move those parameters around until each one looks good to you.
+  - if you made a blendshape for blinking, open the `eyelids` dropdown:  
+		- `eyelid type`: blendshapes
+		- `eyelids mesh`: drag in the body mesh from the hierarchy  
 		- under `blendshape states` set `blink` to body mesh and `looking up`/`looking down` to `none`
 
 TECHNICALLY you can call this done & upload it! it's playable now but it'll be wearing every outfit at once. let's keep adding stuff >:D
