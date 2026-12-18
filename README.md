@@ -282,7 +282,7 @@ this is the absolute base important thing you need for your avatar to work in VR
 	- `Lipsync > Auto Detect` check that all your visemes got copied correctly and assign any missing ones. if you used the jaw flap method, you can set it to that instead, and then set the min and max jaw movement.
 	- if you rigged the eyes, open `eye look > eyes`
 		- in `transforms`, assign `left eye bone` and `right eye bone` to the correct bones from your armature
-	  - in `rotation states` you can fuss with the limits on the eye movements so they point in the right directions and behave normally. i can't give you hard numbers here, just move those parameters around until each one looks good to you.
+	  - in `rotation states` you can fuss with the limits on the eye movements so they point in the right directions and behave normally. i can't give you hard numbers here, just move those parameters around until each one looks good to you. don't forget that the left and right directions refer to the avatar's left and right, not yours.
 	- if you made a blendshape for blinking, open the `eyelids` dropdown:  
 		- `eyelid type`: blendshapes
 		- `eyelids mesh`: drag in the body mesh from the hierarchy  
