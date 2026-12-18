@@ -255,10 +255,10 @@ once that's done make sure to drag those new files into your unity project's tex
 now, back to the unity material mines. for each ghostly material:
 - poiyomi toon
 - top right setting change from opaque to transclipping or transparent (whichever looks better to you)
-- `Color & normals > Color and alpha` use the RGBA sliders to pick a tone to overlay onto your avatar. the A (alpha) value at the bottom will also change your avi's transparency once you do the next step; (also, you can save this swatch by clicking the little square in the swatches area at the bottom of the popup)
-- `alpha options > uncheck force opaque`
+- `Color & normals > Color and alpha` use the RGBA sliders to pick a tone to overlay onto your avatar. the A (alpha) value at the bottom will also change your avi's transparency *once you do the next step*; (also, you can save this swatch by clicking the little square in the swatches area at the bottom of the popup)
+- `alpha options > uncheck force opaque` (now is transparent. you can go back and tweak the alpha value in color and alpha if you want)
 - `Special FX > emissions >` check & open `emission 1` (0 doesnt do anything)
-	- if material is transparent, drag the emmission mask texture you made into the emission mask slot.
+	- if material needs it (hair etc), drag the emmission mask texture you made into the emission mask slot.
 	- `Emission Color` pick a color for your emissions. you can reuse the swatch from earlier or mix a new shade to your liking.
 	- `Emission strength` 5
 	- check `use base colours` ON
@@ -375,5 +375,5 @@ thanks for reading all this!! i hope it isn't too difficult. feel free to messag
 
 ### SOMEDAY WE'LL FIGURE OUT
 
-- cool effects like smoke and flames and stuff
+- a better ghostly material
 - maybe somehow exporting and applying animations... that's some big brained stuff...
