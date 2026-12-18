@@ -92,7 +92,7 @@ she has a whole guide series about making avatars from scratch that is one of th
 - depending on your race you may not have as many fingers. vrchat requires the thumb, index, and middle, so it's okay to omit the ring and pinky finger if needed.
 - the rainhet tutorial gives two bones per eye, which isn't required here. you just need one horizontal bone (like the first one she adds), the base of which should sit where you imagine the back of the eyesocket is. much shallower/smaller than the big anime eyes in the tutorial! also, the eyeball itsself is just a texture, so the only part we can move around is the pupil. you may need to adjust it's position so it only clips into the head where you want it to.
 - keep in mind that the mesh is only going to be able to pivot where there are edge loops. it's less important on higher poly parts and models, but for the really low poly bits like fingers and hair, it makes a huge difference.
-![example of the bones aligning with edges](/rig_hinges.jpg)
+![example of the bones aligning with edges](/rig_hinges.png)
 
 IF you want any physbones (wavy hair, clothing bits, boob jiggle, etc.) you can add bones at this stage.  
 do the same parent > keep offset thing and attach them to appropriate anchors. cape > chest, skirt > hips, hair > head, etc. if you have multiple outfits that can fit the same bones, make sure to weight paint them properly.
