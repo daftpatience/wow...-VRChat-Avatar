@@ -276,13 +276,14 @@ it took a little fiddling to get the hair to behave. I found copying the materia
 this is the absolute base important thing you need for your avatar to work in VRChat.
 
 - select your FBX in the  **hierarchy** and look at **inspector**.
-- click `Add Component` and search for `VRC Avatar Descriptor`.
-  - `view > edit view position` you'll see a little floating sphere with a gimbal to move around in the scene. align this vertically with the eyeline of your avatar, and align the depth with approximately the eyesockets. keep it centered on the X axis (between the eyes).
-  - `Lipsync > Auto Detect` check that all your visemes got copied correctly and assign any missing ones. if you used the jaw flap method, you can set it to that instead, and then set the min and max jaw movement.
+
+- click `Add Component` and search for `VRC Avatar Descriptor`:
+	- `view > edit view position` you'll see a little floating sphere with a gimbal to move around in the scene. align this vertically with the eyeline of your avatar, and align the depth with approximately the eyesockets. keep it centered on the X axis (between the eyes).
+	- `Lipsync > Auto Detect` check that all your visemes got copied correctly and assign any missing ones. if you used the jaw flap method, you can set it to that instead, and then set the min and max jaw movement.
 	- if you rigged the eyes, open `eye look > eyes`
 		- in `transforms`, assign `left eye bone` and `right eye bone` to the correct bones from your armature
 	  - in `rotation states` you can fuss with the limits on the eye movements so they point in the right directions and behave normally. i can't give you hard numbers here, just move those parameters around until each one looks good to you.
-  - if you made a blendshape for blinking, open the `eyelids` dropdown:  
+	- if you made a blendshape for blinking, open the `eyelids` dropdown:  
 		- `eyelid type`: blendshapes
 		- `eyelids mesh`: drag in the body mesh from the hierarchy  
 		- under `blendshape states` set `blink` to body mesh and `looking up`/`looking down` to `none`
